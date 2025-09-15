@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp3.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            MaximumWidthRequest="1000"
+            >
+            <Image
+                Source="samolot.png"
+                MaximumHeightRequest="400"
+                MaximumWidthRequest="1000"
+                  />
+            <HorizontalStackLayout WidthRequest="1000" Spacing="40" >
+            
+                <RadioButton Content="W obie strony" IsChecked="True" x:Name="Obie" />
+                <RadioButton Content="W jedna strone" x:Name="Jedna" />
+                <CheckBox   x:Name="Hotel"/>
+                <Label Text="Podaj hotel" HorizontalOptions="End" VerticalOptions="Center"/>
+                
+            </HorizontalStackLayout>
+            <HorizontalStackLayout WidthRequest="1000" Spacing="40">
+                <VerticalStackLayout WidthRequest="400" Spacing="20">
+                    <Label
+                        Text="Miejsce wylotu"
+                        FontAttributes="Bold"
+                         />
+                    <Entry x:Name="mW" />
+                </VerticalStackLayout>
+
+                <VerticalStackLayout WidthRequest="400" Spacing="20" >
+                    <Label
+                    Text="Miejsce przylotu"
+                     FontAttributes="Bold"
+                        />
+                    <Entry x:Name="mP" />
+                </VerticalStackLayout>
+
+
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout WidthRequest="1000" Spacing="40">
+                <VerticalStackLayout WidthRequest="200" Spacing="20">
+                    <Label
+                         Text="Data wylotu"
+                         FontAttributes="Bold"
+         />
+                    <DatePicker x:Name="dataW" />
+                </VerticalStackLayout>
+                <VerticalStackLayout WidthRequest="200" Spacing="20">
+                    <Label
+                Text="Data przylotu"
+                FontAttributes="Bold"
+/>
+                    <DatePicker x:Name="dataP" />
+                </VerticalStackLayout>
+                <VerticalStackLayout WidthRequest="200" Spacing="20">
+                    <Entry x:Name="iloscOsob" Placeholder="Ilość osób" Keyboard="Numeric" MaximumWidthRequest="400"/>
+                </VerticalStackLayout>
+                <Button
+                
+                x:Name="CounterBtn"
+                Text="Szukaj" 
+                Clicked="OnCounterClicked"
+                />
+            </HorizontalStackLayout>
+            
+            <Label
+                x:Name="Result"
+                FontAttributes="Bold"
+                FontSize="18"
+                HorizontalOptions="Center"
+                TextColor="Black"
+                />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
